@@ -59,6 +59,7 @@ const commands = [
         required: true,
 
         choices: [
+        
           {
             name: "TheIsland",
             value: "TheIsland",
@@ -94,6 +95,10 @@ const commands = [
           {
             name: "Lost Colony",
             value: "Lost Colony",
+          },
+          {
+            name: "Dragontopia",
+            value: "Dragontopia",
           },
         ],
       },
