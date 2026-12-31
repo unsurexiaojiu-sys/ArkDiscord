@@ -45,6 +45,7 @@ const MAP_NAMES = {
   Valguero: "Valguero",
   "Lost Colony": "Lost",
   Dragontopia: "Dragontopia",
+  GenOne: "GenOen",
 };
 
 // =========================
