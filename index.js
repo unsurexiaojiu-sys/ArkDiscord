@@ -105,7 +105,7 @@ function findServer(list, number) {
     (s) =>
       s.Name &&
       s.Name.includes("PVP") &&
-      !s.Name.includes("SmallTribes") &&
+      s.Name.includes("SmallTribes") &&
       !s.Name.includes("PVE") &&
       !s.Name.includes("Conquest") &&
       !s.Name.includes("Modded") &&
@@ -120,7 +120,7 @@ function findServersByMap(list, mapName) {
     if (
       !s.Name ||
       !s.Name.includes("PVP") ||
-      s.Name.includes("SmallTribes") ||
+      !s.Name.includes("SmallTribes") ||
       s.Name.includes("PVE") ||
       s.Name.includes("Conquest") ||
       s.Name.includes("Modded") ||
